@@ -1,0 +1,10 @@
+Environment,Tier,Availability_Zone,CIDR,Required_IPs,Usable_IPs
+prod,public,a,10.112.12.0/26,52,59
+prod,public,b,10.112.12.64/26,52,59
+prod,public,c,10.112.12.128/26,52,59
+prod,app,a,10.112.0.0/22,533,1019
+prod,app,b,10.112.4.0/22,533,1019
+prod,app,c,10.112.8.0/22,533,1019
+prod,data,a,10.112.12.192/27,24,27
+prod,data,b,10.112.12.224/27,24,27
+prod,data,c,10.112.13.0/27,24,27
